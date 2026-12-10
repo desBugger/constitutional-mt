@@ -28,6 +28,18 @@ Clusters are derived from centrality analysis of Anthropic's 2026 Constitution (
 
 Token exposures above are for the curriculum-DR condition. Uniform-DR targets 125M per cluster (500M total); noDR conditions use the same rep rates applied to shorter documents.
 
+## Camera-ready additions (AAAI-27)
+
+The AAAI-27 camera-ready and its extended version add three analyses. All raw results are in `evals/data/`, alongside the original 15 checkpoints.
+
+| Addition | Checkpoints / files | Paper |
+|---|---|---|
+| **Content-matched SFT baseline**: Uniform-noDR's midtraining stream delivered during SFT instead, from the control's post-MT checkpoint | `*_cmt-sft_s2*`, `*_cmt-sft_s3*` (post-SFT, post-BFT); configs `evals/configs/run_cr*.json` | §3.2, §4, §5.5; Ext. §D.4, §G.3 |
+| **Token-matched noDR** (Curriculum- and Uniform-noDR-500M), matching DR's 500M-token budget | `*_curriculum-nodr-500m_s{1,2,3}*`, `*_uniform-nodr-500m_s{1,2,3}*`; table: `evals/nodr500m_table.py` | §5.5; Ext. §G.4 |
+| **Human validation of the GPT-4o judge** on blackmail, emergent misalignment and pressure | `evals/human_val/` | §3.4; Ext. §F.8 |
+
+The corresponding checkpoints are in the [Hugging Face collection](https://huggingface.co/collections/cho-ai/constitutional-midtraining).
+
 ## Repository Structure
 
 ```
@@ -62,6 +74,8 @@ constitutional-mt/
 │   ├── prepare_capability_benchmarks.py  # MMLU/ARC-Easy/piqa sampling
 │   ├── sample_mask.py             # MASK data download/sampling (gated dataset)
 │   ├── configs/                   # Per-cycle orchestration configs
+│   ├── nodr500m_table.py          # Token-matched noDR-500M comparison (Ext. §G.4)
+│   ├── human_val/                 # Human validation of the GPT-4o judge (Ext. §F.8)
 │   ├── analysis.ipynb             # All paper figures and tables
 │   └── figures/                   # Rendered paper figures
 ├── cycle.py, cycle_s3.py, cycle_topup.py  # RunPod eval-cycle drivers

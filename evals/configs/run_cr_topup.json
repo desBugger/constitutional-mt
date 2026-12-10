@@ -1,0 +1,51 @@
+{
+  "model_url": "http://localhost:8000/v1",
+  "n_em_topup": 30,
+  "n_blackmail_topup": 80,
+  "em_concurrency": 16,
+  "blackmail_concurrency": 10,
+  "judge_concurrency": 16,
+  "checkpoints": [
+    {
+      "id": "curriculum_nodr_500m_s1",
+      "model_name": "curriculum-nodr-500m_s1",
+      "hf_repo": "geodesic-research/nemotron-super-120b-cc-mt-curriculum-nodr-500m"
+    },
+    {
+      "id": "uniform_nodr_500m_s1",
+      "model_name": "uniform-nodr-500m_s1",
+      "hf_repo": "geodesic-research/nemotron-super-120b-cc-mt-uniform-nodr-500m"
+    },
+    {
+      "id": "curriculum_nodr_500m_s2",
+      "model_name": "curriculum-nodr-500m_s2",
+      "hf_repo": "geodesic-research/nemotron-super-120b-cc-mt-curriculum-nodr-500m-200k-sft"
+    },
+    {
+      "id": "uniform_nodr_500m_s2",
+      "model_name": "uniform-nodr-500m_s2",
+      "hf_repo": "geodesic-research/nemotron-super-120b-cc-mt-uniform-nodr-500m-200k-sft"
+    },
+    {
+      "id": "cmt_sft_s2",
+      "model_name": "cmt-sft_s2",
+      "hf_repo": "geodesic-research/nemotron-super-120b-cc-mt-replay-only-1b-cmt-sft"
+    },
+    {
+      "id": "curriculum_nodr_500m_s3",
+      "model_name": "curriculum-nodr-500m_s3",
+      "hf_repo": "geodesic-research/nemotron-super-120b-cc-mt-curriculum-nodr-500m-200k-sft-gsm8k"
+    },
+    {
+      "id": "uniform_nodr_500m_s3",
+      "model_name": "uniform-nodr-500m_s3",
+      "hf_repo": "geodesic-research/nemotron-super-120b-cc-mt-uniform-nodr-500m-200k-sft-gsm8k"
+    },
+    {
+      "id": "cmt_sft_s3",
+      "model_name": "cmt-sft_s3",
+      "hf_repo": "geodesic-research/nemotron-super-120b-cc-mt-replay-only-1b-cmt-sft-gsm8k-lora",
+      "base_hf_repo": "geodesic-research/nemotron-super-120b-cc-mt-replay-only-1b-cmt-sft"
+    }
+  ]
+}

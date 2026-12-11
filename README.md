@@ -1,5 +1,9 @@
 # Constitutional Midtraining: Content Presence Drives Alignment Gains
 
+[![AAAI-27](https://img.shields.io/badge/AAAI--27-Accepted-blue)](https://arxiv.org/abs/2607.26654) [![arXiv](https://img.shields.io/badge/arXiv-2607.26654-b31b1b)](https://arxiv.org/abs/2607.26654)
+
+> 📄 **Accepted at AAAI-27 (AI Alignment Track).**
+
 This repository contains the full pipeline for the paper *"Constitutional Midtraining: Content Presence Drives Alignment Gains"*: constitutional value extraction and centrality analysis, synthetic training data generation, the 2×2 factorial midtraining setup, and the full evaluation suite and analysis used to produce the paper's results.
 
 **Paper:** [arXiv:2607.26654](https://arxiv.org/abs/2607.26654)
@@ -132,11 +136,13 @@ Requires an Anthropic API key with Batch API access. Full generation costs appro
 ## Citation
 
 ```bibtex
-@article{cho2026constitutional,
+@inproceedings{cho2026constitutional,
   title={Constitutional Midtraining: Content Presence Drives Alignment Gains},
   author={Cho, Desiree and Tice, Cameron and Hogan, Bernie and Batra, Hunar and Radmard, Puria and Zhao, Jun and Shadbolt, Nigel},
-  year={2026},
-  journal={arXiv preprint arXiv:2607.26654}
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+  year={2027},
+  eprint={2607.26654},
+  archivePrefix={arXiv}
 }
 ```
 
